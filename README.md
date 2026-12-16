@@ -2,7 +2,7 @@
 
 **Empresa:** PrometeusTech
 **Cliente:** Panadería La Espiga (inventada), caso 25
-**Equipo:** Leonardo Rodríguez Flores, `No. de control: ESCRIBIR AQUÍ`
+**Equipo:** Leonardo Rodríguez Flores, ``
 
 **Proceso que se automatiza:** a las 18:00 el sistema junta los pedidos de las tiendas, calcula cuánto producir de cada pan y manda por correo la hoja de producción y la ruta de reparto.
 
@@ -10,7 +10,7 @@
 
 **Herramienta:** Google Apps Script con Google Sheets y Google Forms. Corre en la nube de Google.
 
-**Video (2 min):** `PEGAR LIGA AQUÍ`
+**Video:** ``
 
 | Misión | Archivo |
 |---|---|
